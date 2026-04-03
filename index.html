@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal Website</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+      color: #fff;
+      padding: 30px 15px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 2.5rem;
+      color: #eee;
+    }
+
+    h2 {
+      margin: 40px 0 20px;
+      font-size: 1.5rem;
+      color: #ccc;
+      border-left: 5px solid #ff4d4d;
+      padding-left: 10px;
+    }
+
+    .search-bar {
+      display: block;
+      margin: 0 auto 30px;
+      width: 100%;
+      max-width: 450px;
+      padding: 12px 15px;
+      border-radius: 30px;
+      border: none;
+      outline: none;
+      font-size: 1rem;
+      background: #2a2a2a;
+      color: white;
+      box-shadow: inset 0 2px 6px rgba(0,0,0,0.6);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 20px;
+      width: 100%;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 15px 40px;
+      font-size: 1rem;
+      font-weight: bold;
+      text-transform: uppercase;
+      text-align: center;
+      border: none;
+      border-radius: 40px;
+      cursor: pointer;
+      transition: 0.3s ease;
+      box-shadow: 0 6px 0 rgba(0, 0, 0, 0.6);
+      text-decoration: none;
+      color: white;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 15px rgba(0, 0, 0, 0.7);
+      filter: brightness(1.15);
+    }
+
+    /* Colors (men-style) */
+    .chrome { background: #4285f4; }
+    .firefox { background: #ff7139; }
+    .edge { background: #0a84ff; }
+    .brave { background: #f06428; }
+    .opera { background: #cc0f16; }
+
+    .youtube { background: #cc0000; }
+    .instagram { background: #833ab4; }
+    .twitter { background: #1da1f2; }
+    .facebook { background: #1877f2; }
+    .snapchat { background: #fffc00; color: #111; }
+    .tiktok { background: #000; }
+
+    .amazon { background: #ff9900; color: #111; }
+    .flipkart { background: #2874f0; }
+    .ebay { background: #e53238; }
+    .myntra { background: #ff3f6c; }
+
+    .netflix { background: #e50914; }
+    .spotify { background: #1db954; }
+    .disney { background: #113ccf; }
+    .hotstar { background: #1f80e0; }
+
+    .practo { background: #2d62ed; }
+    .webmd { background: #006699; }
+    .onemg { background: #e67e22; }
+    .healthline { background: #008080; }
+
+    .coursera { background: #2a73cc; }
+    .khan { background: #14bf96; }
+    .udemy { background: #a435f0; }
+    .wikipedia { background: #636466; }
+
+    /* Food */
+    .zomato { background: #e23744; }
+    .swiggy { background: #fc8019; }
+    .ubereats { background: #06c167; }
+    .dominos { background: #006491; }
+    .mcdonalds { background: #ffbc0d; color: #111; }
+
+/* Gaming */
+.steam { background: #1b2838; }        /* Steam dark blue */
+.epic { background: #2a2a2a; }         /* Epic Games black/gray */
+.roblox { background: #e30000; }       /* Roblox red */
+.twitch { background: #9146ff; }       /* Twitch purple */
+.ign { background: #d4141c; }          /* IGN red */
+
+
+/* Finance & Payments */
+.paypal { background: #003087; }     /* PayPal dark blue */
+.gpay { background: #4285F4; }       /* Google Pay blue */
+.phonepe { background: #5f259f; }    /* PhonePe purple */
+.paytm { background: #00baf2; }      /* Paytm cyan */
+.binance { background: #f3ba2f; }    /* Binance gold */
+
+
+  </style>
+</head>
+<body>
+  <h1>🌐 My Web Portal</h1>
+  <input type="text" id="search" class="search-bar" placeholder="Type site name (e.g., YouTube)...">
+
+  <!-- Browsers -->
+  <h2>Browsers</h2>
+  <div class="grid">
+    <a href="https://www.google.com/chrome/" target="_blank" class="btn chrome">Chrome</a>
+    <a href="https://www.mozilla.org/firefox/" target="_blank" class="btn firefox">Firefox</a>
+    <a href="https://www.microsoft.com/edge" target="_blank" class="btn edge">Edge</a>
+    <a href="https://brave.com" target="_blank" class="btn brave">Brave</a>
+    <a href="https://www.opera.com" target="_blank" class="btn opera">Opera</a>
+  </div>
+
+  <!-- Social Media -->
+  <h2>Social Media</h2>
+  <div class="grid">
+    <a href="https://www.youtube.com" target="_blank" class="btn youtube">YouTube</a>
+    <a href="https://www.instagram.com" target="_blank" class="btn instagram">Instagram</a>
+    <a href="https://twitter.com" target="_blank" class="btn twitter">Twitter</a>
+    <a href="https://www.facebook.com" target="_blank" class="btn facebook">Facebook</a>
+    <a href="https://www.snapchat.com" target="_blank" class="btn snapchat">Snapchat</a>
+    <a href="https://www.tiktok.com" target="_blank" class="btn tiktok">TikTok</a>
+  </div>
+
+  <!-- Shopping -->
+  <h2>Shopping</h2>
+  <div class="grid">
+    <a href="https://www.amazon.com" target="_blank" class="btn amazon">Amazon</a>
+    <a href="https://www.flipkart.com" target="_blank" class="btn flipkart">Flipkart</a>
+    <a href="https://www.ebay.com" target="_blank" class="btn ebay">eBay</a>
+    <a href="https://www.myntra.com" target="_blank" class="btn myntra">Myntra</a>
+  </div>
+
+  <!-- Entertainment -->
+  <h2>Entertainment</h2>
+  <div class="grid">
+    <a href="https://www.netflix.com" target="_blank" class="btn netflix">Netflix</a>
+    <a href="https://open.spotify.com" target="_blank" class="btn spotify">Spotify</a>
+    <a href="https://www.disneyplus.com" target="_blank" class="btn disney">Disney+</a>
+    <a href="https://www.hotstar.com" target="_blank" class="btn hotstar">Hotstar</a>
+  </div>
+
+  <!-- Health -->
+  <h2>Health</h2>
+  <div class="grid">
+    <a href="https://www.practo.com" target="_blank" class="btn practo">Practo</a>
+    <a href="https://www.webmd.com" target="_blank" class="btn webmd">WebMD</a>
+    <a href="https://www.1mg.com" target="_blank" class="btn onemg">1mg</a>
+    <a href="https://www.healthline.com" target="_blank" class="btn healthline">Healthline</a>
+  </div>
+
+  <!-- Education -->
+  <h2>Education</h2>
+  <div class="grid">
+    <a href="https://www.coursera.org" target="_blank" class="btn coursera">Coursera</a>
+    <a href="https://www.khanacademy.org" target="_blank" class="btn khan">Khan Academy</a>
+    <a href="https://www.udemy.com" target="_blank" class="btn udemy">Udemy</a>
+    <a href="https://www.wikipedia.org" target="_blank" class="btn wikipedia">Wikipedia</a>
+  </div>
+
+  <!-- Food & Delivery -->
+  <h2>Food & Delivery</h2>
+  <div class="grid">
+    <a href="https://www.zomato.com" target="_blank" class="btn zomato">Zomato</a>
+    <a href="https://www.swiggy.com" target="_blank" class="btn swiggy">Swiggy</a>
+    <a href="https://www.ubereats.com" target="_blank" class="btn ubereats">Uber Eats</a>
+    <a href="https://www.dominos.co.in" target="_blank" class="btn dominos">Domino's</a>
+    <a href="https://www.mcdonalds.com" target="_blank" class="btn mcdonalds">McDonald's</a>
+  </div>
+
+<!-- Gaming -->
+<h2>🎮 Gaming</h2>
+<div class="grid">
+  <a href="https://store.steampowered.com" target="_blank" class="btn steam">Steam</a>
+  <a href="https://store.epicgames.com" target="_blank" class="btn epic">Epic Games</a>
+  <a href="https://www.roblox.com" target="_blank" class="btn roblox">Roblox</a>
+  <a href="https://www.twitch.tv" target="_blank" class="btn twitch">Twitch</a>
+  <a href="https://www.ign.com" target="_blank" class="btn ign">IGN</a>
+</div>
+
+<!-- Finance & Payments -->
+<h2>💳 Finance & Payments</h2>
+<div class="grid">
+  <a href="https://www.paypal.com" target="_blank" class="btn paypal">PayPal</a>
+  <a href="https://pay.google.com" target="_blank" class="btn gpay">Google Pay</a>
+  <a href="https://www.phonepe.com" target="_blank" class="btn phonepe">PhonePe</a>
+  <a href="https://paytm.com" target="_blank" class="btn paytm">Paytm</a>
+  <a href="https://www.binance.com" target="_blank" class="btn binance">Binance</a>
+</div>
+
+
+
+  <script>
+    const sites = {
+      chrome: "https://www.google.com/chrome/",
+      firefox: "https://www.mozilla.org/firefox/",
+      edge: "https://www.microsoft.com/edge",
+      brave: "https://brave.com",
+      opera: "https://www.opera.com",
+      youtube: "https://www.youtube.com",
+      instagram: "https://www.instagram.com",
+      twitter: "https://twitter.com",
+      facebook: "https://www.facebook.com",
+      snapchat: "https://www.snapchat.com",
+      tiktok: "https://www.tiktok.com",
+      amazon: "https://www.amazon.com",
+      flipkart: "https://www.flipkart.com",
+      ebay: "https://www.ebay.com",
+      myntra: "https://www.myntra.com",
+      netflix: "https://www.netflix.com",
+      spotify: "https://open.spotify.com",
+      disney: "https://www.disneyplus.com",
+      hotstar: "https://www.hotstar.com",
+      practo: "https://www.practo.com",
+      webmd: "https://www.webmd.com",
+      onemg: "https://www.1mg.com",
+      healthline: "https://www.healthline.com",
+      coursera: "https://www.coursera.org",
+      khan: "https://www.khanacademy.org",
+      udemy: "https://www.udemy.com",
+      wikipedia: "https://www.wikipedia.org",
+      zomato: "https://www.zomato.com",
+      swiggy: "https://www.swiggy.com",
+      ubereats: "https://www.ubereats.com",
+      dominos: "https://www.dominos.co.in",
+      mcdonalds: "https://www.mcdonalds.com"
+    };
+
+    document.getElementById("search").addEventListener("keypress", function(e) {
+      if (e.key === "Enter") {
+        let query = e.target.value.toLowerCase().trim();
+        if (sites[query]) {
+          window.open(sites[query], "_blank");
+        } else {
+          alert("Website not in portal!");
+        }
+      }
+    });
+steam: "https://store.steampowered.com",
+epic: "https://store.epicgames.com",
+roblox: "https://www.roblox.com",
+twitch: "https://www.twitch.tv",
+ign: "https://www.ign.com",
+
+
+
+paypal: "https://www.paypal.com",
+gpay: "https://pay.google.com",
+phonepe: "https://www.phonepe.com",
+paytm: "https://paytm.com",
+binance: "https://www.binance.com",
+
+  </script>
+</body>
+</html>
